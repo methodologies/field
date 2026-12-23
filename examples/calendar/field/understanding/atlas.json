@@ -1,0 +1,9 @@
+{
+  "format": "atlas/1.2",
+  "id": "calendar",
+  "title": "Calendar",
+  "trees": [
+    "trees/time",
+    "trees/ours"
+  ]
+}

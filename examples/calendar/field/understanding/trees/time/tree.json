@@ -1,0 +1,17 @@
+{
+  "id": "time",
+  "title": "Offering time and keeping it",
+  "scope": "The way people decide which hours others may have, the hours they keep for themselves, and the things a calendar leaves out.",
+  "base": "in-their-name",
+  "children": [
+    {
+      "point": "two-calendars"
+    },
+    {
+      "point": "empty-slot"
+    },
+    {
+      "point": "by-hand"
+    }
+  ]
+}

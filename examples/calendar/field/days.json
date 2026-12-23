@@ -1,0 +1,20 @@
+{
+  "channels/app-stores": {"written":"2026-09-21"},
+  "channels/apps": {"written":"2026-09-21"},
+  "channels/support": {"written":"2026-09-21"},
+  "choices/chosen-hours": {"written":"2026-10-03","changed":["2026-10-13"]},
+  "choices/follow-one-booking": {"written":"2026-10-12"},
+  "choices/guest-suggests": {"written":"2026-10-12"},
+  "choices/practice-week": {"written":"2026-10-03"},
+  "library/harbour-week": {"written":"2026-10-08","changed":["2026-10-09"]},
+  "library/three-pages": {"written":"2026-10-08"},
+  "people/colleagues": {"written":"2026-10-09"},
+  "people/guests": {"written":"2026-09-28"},
+  "people/hosts": {"written":"2026-09-28"},
+  "people/reception": {"written":"2026-09-28"},
+  "understanding/by-hand": {"written":"2026-10-02"},
+  "understanding/empty-slot": {"written":"2026-10-08","changed":["2026-10-13"]},
+  "understanding/in-their-name": {"written":"2026-10-09"},
+  "understanding/open-invitation": {"written":"2026-10-08","changed":["2026-10-13"]},
+  "understanding/two-calendars": {"written":"2026-10-09"}
+}

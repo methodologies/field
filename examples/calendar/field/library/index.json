@@ -1,0 +1,32 @@
+{
+  "types": {
+    "Case": {
+      "Practice": "text",
+      "Week of": "date"
+    },
+    "Comparison": {
+      "Pages": "number"
+    }
+  },
+  "columns": [
+    "Title",
+    "Type",
+    "Pages"
+  ],
+  "views": [
+    {
+      "id": "cases",
+      "title": "Cases by week",
+      "filters": {
+        "Type": "Case"
+      },
+      "sort": "Week of",
+      "descending": true,
+      "columns": [
+        "Title",
+        "Practice",
+        "Week of"
+      ]
+    }
+  ]
+}

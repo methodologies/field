@@ -1,0 +1,2 @@
+# Seals and stamps follow the exact bytes, so a checkout never changes them.
+* -text

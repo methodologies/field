@@ -1,0 +1,7 @@
+/node_modules/
+/dist/
+/.scratch/
+/tmp/
+/atlas/.atlas-candidate/
+.DS_Store
+__pycache__/

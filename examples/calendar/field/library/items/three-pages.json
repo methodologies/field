@@ -1,0 +1,22 @@
+{
+  "title": "Three booking pages say three different things about hidden hours",
+  "type": "Comparison",
+  "properties": {
+    "Pages": 3
+  },
+  "tags": [
+    "Wording"
+  ],
+  "pages": [
+    {
+      "id": "report",
+      "title": "The three pages side by side",
+      "path": "library/pages/three-pages.md"
+    },
+    {
+      "id": "limits",
+      "title": "Limits of the comparison",
+      "path": "library/pages/three-pages-limits.md"
+    }
+  ]
+}

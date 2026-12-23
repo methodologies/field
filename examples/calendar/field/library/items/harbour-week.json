@@ -1,0 +1,24 @@
+{
+  "title": "Harbour Practice’s page offered a closed hour for twenty-five minutes",
+  "type": "Case",
+  "properties": {
+    "Practice": "Harbour Practice",
+    "Week of": "2026-10-05"
+  },
+  "tags": [
+    "Late change"
+  ],
+  "pages": [
+    {
+      "id": "report",
+      "title": "The closed hour on 6 October",
+      "path": "library/pages/harbour-week.md"
+    }
+  ],
+  "links": [
+    {
+      "to": "understanding/two-calendars",
+      "why": "This claim is based on the report."
+    }
+  ]
+}

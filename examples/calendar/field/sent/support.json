@@ -1,0 +1,8 @@
+[
+  {"on":"2026-10-09","did":"support_reply","count":4},
+  {"on":"2026-10-12","did":"support_reply","count":6},
+  {"on":"2026-10-13","did":"support_reply","count":5},
+  {"on":"2026-10-14","did":"support_reply","count":2},
+  {"on":"2026-10-13","did":"support_handover","count":1},
+  {"on":"2026-10-13","did":"support_promise","count":1,"for":"promises/lost-hour"}
+]
