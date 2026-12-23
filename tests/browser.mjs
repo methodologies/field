@@ -51,7 +51,8 @@ test('a sheet opens from the margin and the reader keeps their place', async () 
 test('an entry is found by typing and opened from the keyboard', async () => {
   const {page, problems} = await visit(await example('calendar'))
   await page.keyboard.press('/')
-  await page.keyboard.type('earliest')
+  // In one step, because a slow machine shows a list for each letter.
+  await page.keyboard.insertText('earliest')
   const list = page.getByRole('listbox')
   await list.waitFor()
   await page.keyboard.press('ArrowDown')
