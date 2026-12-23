@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import {access, readdir, readFile} from 'node:fs/promises'
-import {dirname, join, relative} from 'node:path'
+import {dirname, join, relative, sep} from 'node:path'
 import {test} from 'node:test'
 import {commands} from '../apps/cli/commands.mjs'
 import {help} from '../apps/explorer/pages.mjs'
@@ -14,12 +14,14 @@ import {written} from '../scripts/reference.mjs'
 import {callsIn, example, fresh, home} from './help.mjs'
 
 const skip = new Set(['node_modules', '.git', '.scratch', 'tmp', 'dist', 'private', 'images'])
+// A link is written with forward slashes on every system.
+const within = path => relative(home, path).split(sep).join('/')
 async function pagesIn(folder) {
   const found = []
   for (const item of await readdir(folder, {withFileTypes: true})) {
     if (skip.has(item.name)) continue
     if (item.isDirectory()) found.push(...await pagesIn(join(folder, item.name)))
-    else if (item.name.endsWith('.md')) found.push(relative(home, join(folder, item.name)))
+    else if (item.name.endsWith('.md')) found.push(within(join(folder, item.name)))
   }
   return found
 }
@@ -31,7 +33,7 @@ test('every link leads to a page and to a heading on it', async () => {
   const lost = []
   for (const [path, text] of pages) for (const [, href] of prose(text).matchAll(/\]\(\s*<?([^)\s>]+)>?(?:\s+"[^"]*")?\)/g)) {
     if (/^[a-z]+:/i.test(href)) continue
-    const [file, hash] = href.split('#'), to = file ? relative(home, join(home, dirname(path), decodeURIComponent(file))) : path
+    const [file, hash] = href.split('#'), to = file ? within(join(home, dirname(path), decodeURIComponent(file))) : path
     if (!await access(join(home, to)).then(() => true, () => false)) lost.push(`${path} → ${href}`)
     else if (hash && !(pages.has(to) ? headingsOf(pages.get(to)) : []).includes(hash)) lost.push(`${path} → ${href} (no such heading)`)
   }
